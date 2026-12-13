@@ -26,7 +26,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-Model berada di `model_gaji_linear_regression.pth` (satu folder dengan `app.py`).
+Model berada di `model_gaji_linear_regression.pth.
 
 ## Struktur
 

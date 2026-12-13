@@ -1,21 +1,35 @@
-# Prediksi Gaji (Linear Regression)
+# R7U
 
-Aplikasi web sederhana untuk memperkirakan gaji berdasarkan lama pengalaman kerja.
-Model dilatih dengan scikit-learn di Google Colab, lalu bobotnya dipindahkan ke
-`torch.nn.Linear` dan disimpan sebagai `model_gaji.pth`.
+- Nama: Rafi Febriwan
+- NPM: 202343501643
 
-## Menjalankan
+# Prediksi Gaji Berdasarkan Pengalaman Kerja
 
-    pip install -r requirements.txt
-    streamlit run app.py
+Aplikasi web (Streamlit) untuk memprediksi **Salary** berdasarkan lama pengalaman kerja memakai model Linear Regression (dataset Salary_dataset.csv).
 
-## Isi repository
+## Fitur input
 
-- `app.py`: antarmuka pengguna (Streamlit)
-- `model_gaji.pth`: model
-- `Rafi_Febriwan.ipynb`: notebook pelatihan dan ekspor model
-- `requirements.txt`: daftar pustaka
+Years Experience (lama pengalaman kerja dalam tahun).
 
-## Hasil evaluasi (data uji)
+## Hasil evaluasi model
 
-R² 0,9347, MAE 5.057,00, RMSE 6.229,17
+| Metrik | Nilai |
+|--------|-------|
+| R²     | 0.9347 |
+| MAE    | 5,057.00 |
+| RMSE   | 6,229.17 |
+
+## Cara menjalankan
+
+```
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Model berada di `model_gaji_linear_regression.pth` (satu folder dengan `app.py`).
+
+## Struktur
+
+- `app.py` – antarmuka & prediksi
+- `model_gaji_linear_regression.pth` – model hasil Colab
+- `requirements.txt`
